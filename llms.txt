@@ -1,0 +1,16 @@
+# 津医保直接读取工具 / Jin Yi Bao Direct Reader
+
+> Windows utility that reads drug search results shown in Jin Yi Bao (天津医保) in a local MuMu Android emulator. 从 MuMu 读取已加载的药品卡片并导出 CSV。
+
+The Windows x64 EXE includes Python. Reading results requires MuMu, the Jin Yi Bao app, and local ADB enabled. Select adb.exe in the emulator's nx_main folder. The CSV contains one row per successfully parsed card, including duplicates. The original release name is v1.1 and the app window displays v1.2.
+
+## Documentation and download
+
+- [Bilingual README with setup, usage, and screenshots](https://raw.githubusercontent.com/tushenCQC/jinyibao-direct-reader/main/README.md)
+- [GitHub Releases](https://github.com/tushenCQC/jinyibao-direct-reader/releases)
+- [v1.1 Windows x64 EXE](https://github.com/tushenCQC/jinyibao-direct-reader/releases/download/v1.1/jinyibao-direct-reader-v1.1-windows-x64.exe)
+
+## Source
+
+- [Tkinter application, local ADB reader, card parser, and CSV exporter](https://raw.githubusercontent.com/tushenCQC/jinyibao-direct-reader/main/app.py)
+- [MIT License](https://raw.githubusercontent.com/tushenCQC/jinyibao-direct-reader/main/LICENSE)

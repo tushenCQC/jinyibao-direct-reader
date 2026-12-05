@@ -2,6 +2,24 @@
 
 [中文](#中文) · [English](#english)
 
+## 下载 / Download
+
+**Windows x64 · 自带 Python 运行库 / Python runtime included**
+
+[下载 v1.1 EXE / Download the v1.1 EXE](https://github.com/tushenCQC/jinyibao-direct-reader/releases/download/v1.1/jinyibao-direct-reader-v1.1-windows-x64.exe) · [发布说明 / Release notes](https://github.com/tushenCQC/jinyibao-direct-reader/releases/tag/v1.1)
+
+在 Windows 上双击 EXE。读取药品结果需要本机 MuMu 模拟器和津医保 App。 Double-click the EXE on Windows. Reading drug results requires a local MuMu emulator with Jin Yi Bao installed.
+
+## 运行截图 / Screenshots
+
+![读取结果、重复卡片和未解析提示 / Parsed results, retained duplicates, and a parsing warning](https://github.com/tushenCQC/jinyibao-direct-reader/releases/download/v1.1/jinyibao-03-results.png)
+
+| 待读取 / Ready to read | 正在读取 / Reading results |
+| --- | --- |
+| ![等待选择本机 ADB / Ready to select a local ADB executable](https://github.com/tushenCQC/jinyibao-direct-reader/releases/download/v1.1/jinyibao-01-ready.png) | ![正在从 MuMu 读取当前页面 / Reading the current page from MuMu](https://github.com/tushenCQC/jinyibao-direct-reader/releases/download/v1.1/jinyibao-02-reading.png) |
+
+截图使用演示数据。 Screenshots use demonstration data.
+
 ## 中文
 
 这是一个 Windows 小工具，从 MuMu 模拟器中津医保已经加载的药品查询结果读取药品和公司名称，并导出 UTF-8 CSV。每张解析成功的卡片对应一行，重复项保留。
@@ -39,3 +57,10 @@ The reader processes the page content already loaded in the emulator. Load any a
 Sign-in happens inside the Jin Yi Bao app. The reader uses the local ADB connection and writes the UI structure to a file in the emulator's Download folder during a read.
 
 The source code is available under the [MIT License](LICENSE).
+
+## 源码导读 / Source guide
+
+- `read_device` 读取本机 MuMu 的页面结构。 `read_device` reads the UI structure from the local MuMu emulator.
+- `parse_cards` 解析药品卡片，`export_csv` 导出药品和公司两列。 `parse_cards` parses the drug cards, and `export_csv` writes the drug and company columns. [app.py](app.py)
+
+工具可直接读取纯文本索引，查找说明、安装包和源码入口。 Tools can read the plain-text index for documentation, downloads, and source files. [llms.txt](https://raw.githubusercontent.com/tushenCQC/jinyibao-direct-reader/main/llms.txt)
