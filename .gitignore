@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+build/
+dist/
+.env
+.env.*
+*.local.json
+*.csv
+*.xlsx
+*.xml
+*.log
+*.exe
+*.zip
